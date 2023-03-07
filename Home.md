@@ -1,4 +1,4 @@
-**|Rb.|Naziv poglavlja|Upute**
+|Rb.|Naziv poglavlja|Upute
 |---|-------------|-----
 |1. |Uvod|
 |1.1.|Svrha|Evidentiranje rezultata provedbe kontinuiranog praćenja na kolegiju Programsko inženjerstvo. Dokument je namijenjen projekt menadžerima, dizajnerima, programerima i testerima. Također, svrha dokumenta je svojevrstan ugovor između naručitelja i izvođača pa ciljana skupina čitatelja uključuje i naručitelje.|
