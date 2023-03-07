@@ -10,4 +10,6 @@
 |2.1.|Perspektiva proizvoda|Opis|
 |2.2.|Funkcije proizvoda|Opis|
 |2.3.|Karakteristike korisnika|Opis|
-
+|2.4.|Ograničenja|Opis|
+|2.5.|Pretpostavke i ovisnost|Opis|
+|2.3.|Ostalo|Opis|
