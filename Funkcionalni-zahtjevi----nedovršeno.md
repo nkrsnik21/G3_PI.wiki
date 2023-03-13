@@ -5,6 +5,7 @@
 |Način provjere|Provjeravaju se podaci uneseni u sustav s podacima na ISVU-u.|
 |Prioritet [1-5]|3 **- srednji prioritet**|
 |Izvor/Porijeklo|dokument iz kojeg vadiš podatke _Korisnički zahtjev_|
+|Rizik|Dodatno|
 
 ***
 
