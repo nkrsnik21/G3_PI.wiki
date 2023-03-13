@@ -1,6 +1,6 @@
 |Identifikator|FZ-01|
 |-|-|
-|Zahtjev|Unos podataka za nove studente, nastavnike|
+|Zahtjev|Sustav omogućuje unos podataka za nove studente, nastavnike|
 |Obrazloženje|Omogućuje se unos podataka o novim studentima na način da se podaci uvezu iz ISVU-a. Za nastavnike se podaci ručno unose kao i dodatne mogućnosti kao što su korisnički podaci i lozinka potrebni za pristup sustavu evidencije studenata.|
 |Način provjere|Provjeravaju se podaci uneseni u sustav s podacima na ISVU-u.|
 |Prioritet [1-5]|3|
