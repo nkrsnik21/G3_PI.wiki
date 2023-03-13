@@ -3,7 +3,7 @@
 |Zahtjev|**Sustav omogućuje/će omogućiti** unos podataka za nove studente, nastavnike|
 |Obrazloženje|Omogućuje se unos podataka o novim studentima na način da se podaci uvezu iz ISVU-a. Za nastavnike se podaci ručno unose kao i **(nema veznika, svaki veznik je zapravo novi fz više se odnosi na zahtjev nego obrazloženje)** dodatne mogućnosti kao što su korisnički podaci i lozinka potrebni za pristup sustavu evidencije studenata. **(čim duže rješenje 10 rečenica)**|
 |Način provjere|Provjeravaju se podaci uneseni u sustav s podacima na ISVU-u.|
-|Prioritet [1-5]|3|
+|Prioritet [1-5]|3 **- srednji prioritet**|
 |Izvor/Porijeklo|dokument iz kojeg vadiš podatke _Korisnički zahtjev_|
 
 ***
